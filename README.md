@@ -1,3 +1,5 @@
+
+
 # Ailog RAG Skills for Claude Code
 
 Professional skills for building, auditing, evaluating, and optimizing RAG (Retrieval-Augmented Generation) systems with Claude Code.
@@ -177,7 +179,7 @@ claude-rag-skills/
 ├── rag-scaffold/
 │   └── SKILL.md           # Scaffold generation instructions
 ├── examples/
-│   └── ...                # Example configurations
+│   └── ...                # Example test dataset
 ├── marketplace.json       # Plugin marketplace metadata
 └── README.md
 ```
